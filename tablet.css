@@ -1,0 +1,10 @@
+@media (max-width: 1024px) {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+  .center {
+    padding-left: calc(50% - 393px);
+    padding-right: calc(50% - 393px);
+  }
+}/*# sourceMappingURL=tablet.css.map */
